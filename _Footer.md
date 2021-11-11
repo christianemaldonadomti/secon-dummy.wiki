@@ -1,0 +1,1 @@
+![se-footer](https://github.com/christianemaldonadomti/secon-dummy/raw/main/assets/images/se-footer.jpg)
