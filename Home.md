@@ -32,4 +32,29 @@
   - [Trámite 001](#)
   - [Trámite 002](#)
   - [Trámite 003](#)
-</summary>
+</details>
+
+<details>
+<summary>Trámites</summary>
+
+- [General](#)
+- [Trámites](#)
+  - [Trámite 001](#)
+  - [Trámite 002](#)
+  - [Trámite 003](#)
+</details>
+
+<details>
+<summary>Programación Front</summary>
+
+- [General](#)
+- Imágenes
+- Git Repo
+- [C#](#)
+  - [Instrucciones](#)
+  - [Estrucutras](#)
+  - [Compilación](#)
+- [Ambiente de pruebas](#)
+- [Ambiente de producción](#)
+
+</details>
