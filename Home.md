@@ -20,7 +20,7 @@
     - [Node JS 14](#)
     - [Docker 2.5.X](#)
     - [Notepad++](#)
-      -[Wine](#)
+      - [Wine](#)
 
 </details>
 
