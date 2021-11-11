@@ -35,16 +35,6 @@
 </details>
 
 <details>
-<summary>Trámites</summary>
-
-- [General](#)
-- [Trámites](#)
-  - [Trámite 001](#)
-  - [Trámite 002](#)
-  - [Trámite 003](#)
-</details>
-
-<details>
 <summary>Programación Front</summary>
 
 - [General](#)
