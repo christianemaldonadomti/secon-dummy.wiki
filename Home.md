@@ -15,12 +15,12 @@
     - [Docker 2.5.X con WSL2](#)
     - [Notepad++](#)
   - [Linux](#)
-    - [Visual Studio Community 19](#)
-    - [Visual Studio Code](#)
+    - [.NET 6](#)
+    - [Visual Studio Code for Linux](#)
     - [Node JS 14](#)
-    - [WSL 2](#)
-    - [Docker 2.5.X con WSL2](#)
+    - [Docker 2.5.X](#)
     - [Notepad++](#)
+      -[Wine](#)
 
 </details>
 
